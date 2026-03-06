@@ -12,3 +12,4 @@ Estado personal: Pendiente
 Nombre: Oriol Serrat
 Tecnología asignada: Node.js
 Estado personal: Pendiente
+prueba cambio
