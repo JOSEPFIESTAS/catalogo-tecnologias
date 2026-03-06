@@ -1,7 +1,7 @@
 === FICHA DEL EQUIPO ===
 
-ESTADO DEL PROYECTO: En planificación
-VERSIÓN: 0.1
+ESTADO DEL PROYECTO: En desarrollo
+VERSIÓN: 0.2
 
 === INTEGRANTE A - COORDINADOR/A ===
 Nombre: Josep Fiestas Reyes
